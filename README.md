@@ -46,11 +46,12 @@
 
 ---
 
-### 🌟 Featured Project
+### 🌟 Featured Projects
 
 | Project | Tech Stack | Description | Source Code |
 | :--- | :--- | :--- | :--- |
 | **[DigOut (The Ingredient Digout)](https://github.com/Tarun25082007/the-ingredient-digout)** | `Java` `Spring Boot` `PostgreSQL` `React` `Docker` `Gemini AI` | Full-stack application that scans product labels via camera or barcode, detects allergens and additives using AI, and checks nutritional guidelines. | [View Repository](https://github.com/Tarun25082007/the-ingredient-digout) |
+| **[Brain & Brawn](https://github.com/Tarun25082007/Brain-Brawn)** | `Python` `Antigravity` `LLM Workflow` `LiteLLM` `Docker` | Zero-dependency Python workflow for agentic IDEs that separates high-level architectural planning (Brain) from local code execution (Brawn) with built-in secret redaction. | [View Repository](https://github.com/Tarun25082007/Brain-Brawn) |
 
 ---
 
