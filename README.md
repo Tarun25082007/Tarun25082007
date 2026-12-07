@@ -31,7 +31,7 @@
 - 🎓 **Education:** Computer Science & Engineering @ BMS College of Engineering (BMSCE)
 - 💻 **Core Focus:** Java, Spring Boot, PostgreSQL, and Data Structures & Algorithms
 - 🧩 **Competitive Programming:** Regularly solving challenges on [LeetCode (@TG25)](https://leetcode.com/u/TG25/)
-- 🛠️ **Current Project:** Building ** **Genie** A Monkey's paw wishing game 
+- 🛠️ **Current Project:** Building  **Genie** A Monkey's paw wishing game 
 - 📫 **Let's Connect:** Reach out on [LinkedIn](https://www.linkedin.com/in/g-tarun-6b86a63b7/) or via email at `gopi.tarun1978@gmail.com`
 
 ---
